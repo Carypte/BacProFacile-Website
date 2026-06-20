@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>BacProFacile – Quiz Électronique</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<div class="top">
+    <a href="../../index.html"><img src="../../Logo.png" width="200px" class="logo"></a>
+    <div class="nav">
+        <a href="../../coursnav/index.html" class="text">Cours</a>
+        <a href="../../quiznav/index.html" class="text" id="a">Quiz</a>
+        <a href="../../ficherevisionnav/index.html" class="text">Fiche de révision</a>
+        <a href="../../bacnav/index.html" class="text">Bac</a>
+    </div>
+    <!--<a href="../../inscription.html" class="inscrire">S'inscrire</a>
+    <a href="../../connexion.html" class="connexion">Se Connecter</a>-->
+</div>
+
+<!-- Quiz en cours -->
+<div class="quiz-page" id="screen-quiz">
+    <div class="quiz-header">
+        <a href="../index.html" class="back-btn">← Retour</a>
+        <div class="quiz-top-info">
+            <span class="subject-name">⚡ Électronique</span>
+            <span class="progress-text" id="progress-text">Question 1 / 5</span>
+        </div>
+    </div>
+    <div class="progress-bar-container">
+        <div class="progress-bar" id="progress-bar" style="width:0%"></div>
+    </div>
+    <div class="question-card">
+        <p class="question-text" id="question-text"></p>
+        <div class="answers-grid" id="answers-grid"></div>
+    </div>
+</div>
+
+<!-- Résultats -->
+<div class="results-page" id="screen-results" style="display:none">
+    <div class="results-container">
+        <div class="score-circle" id="score-circle"></div>
+        <h2 id="result-title"></h2>
+        <p id="result-subtitle"></p>
+        <div class="corrections" id="corrections"></div>
+        <button class="retry-btn" id="retry-btn">🔄 Recommencer</button>
+        <a href="../index.html" class="back-subjects-btn">📚 Changer de matière</a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

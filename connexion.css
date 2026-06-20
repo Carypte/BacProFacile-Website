@@ -1,0 +1,133 @@
+html, body{
+    height:100%;
+    margin:0;
+    padding:0;
+}
+
+body{
+    background: radial-gradient(circle at center, rgb(4, 87, 170) 5%,rgb(70, 150, 220) 15%,#E6EBF0 35%,white 45%);
+    display:flex;
+    flex-direction:column;
+}
+
+::-webkit-scrollbar{
+    background-color: transparent;
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color:rgb(70, 150, 220);
+}
+
+.top {
+    background: linear-gradient(rgb(4, 87, 170),rgb(70, 150, 220));
+    height: 70px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    box-shadow: rgba(0,0,0,0.3) 0px 10px 13px 0px;
+}
+
+.nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.logo {
+    height: 55px;
+    margin-left: 20px;
+}
+
+.text{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    margin: 0 5px;
+    position: relative;
+}
+
+.text::after{
+    content:'';
+    position:absolute;
+    height:3px;
+    width:100%;
+    left:50%;
+    bottom:-3px;
+    transform:translateX(-50%) scaleX(0);
+    background:white;
+    transition:transform .25s ease;
+}
+
+.text:hover:after{
+    transform:translateX(-50%) scaleX(1);
+}
+
+.inscrire {
+    position: absolute;
+    right: 40px;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(rgb(242, 141, 42), rgb(230, 86, 20));
+    padding: 10px 10px;
+    border-radius: 5px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.connexion-header{ 
+    position: absolute; 
+    right: 130px;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(rgb(120, 200 ,90),rgb(70, 150, 50));
+    padding: 10px 10px;
+    border-radius: 5px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.page{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    border-radius:10px;
+    padding-left:4vw;
+    padding-right:4vw;
+    padding-top:8vh;
+    padding-bottom:8vh;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    background-color: transparent;
+    border:2px solid #E5EDF7;
+}
+
+.btn-connexion{
+    border-radius:20px;
+    background: linear-gradient(rgb(120, 200 ,90),rgb(70, 150, 50));
+    border:none;
+    padding:10px 20px;
+    color:white;
+}
+
+.email{
+    border-radius:5px;
+    border:none;
+    padding:10px;
+    padding-right:10%;
+    margin-bottom: 5px;
+}
+
+.mdp{
+    border-radius:5px;
+    border:none;
+    padding:10px;
+    padding-right:10%;
+}
+
+.image{
+    margin-bottom: 2vh;
+    margin-left: 2vw;
+}
