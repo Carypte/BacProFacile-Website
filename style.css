@@ -165,6 +165,67 @@ footer a:hover {
     }
 }
 
+@media (max-width: 768px) {
+
+    /* Cache les boutons connexion/inscription sur mobile */
+    .connexion, .inscrire {
+        display: none;
+    }
+
+    /* Le menu navigation prend toute la largeur */
+    .nav {
+        position: static;
+        transform: none;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .text {
+        font-size: 16px;
+    }
+
+    /* Cache la fille étudiante sur mobile */
+    .FilleEtudiante {
+        display: none;
+    }
+
+    /* Les cartes matières passent en colonne */
+    .matiere {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .matiere-item {
+        width: 80vw;
+        height: auto;
+    }
+
+    /* Les cartes ressources pareil */
+    .ressource {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ressource-item {
+        width: 80vw;
+        height: auto;
+    }
+
+    /* La section info en colonne */
+    .info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Le quiz prend toute la largeur */
+    .quiz {
+        margin-left: 5vw;
+        margin-right: 5vw;
+    }
+}
+
 .ab{
     text-align: center;
     margin-bottom: -2.5vh;
